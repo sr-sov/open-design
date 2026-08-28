@@ -1,0 +1,19 @@
+{
+  "candidateId": "2369aa4d-46fc-48f2-a195-1f2b1ad466ee",
+  "projectId": "509e1e3c-11dd-4d67-b65e-cd4627134867",
+  "runId": "0b6e1cdc-f211-4842-a50d-e9c52c5b30d0",
+  "conversationId": "69a7626c-64c2-4ce1-b4f8-67c541bea2fb",
+  "provenance": {
+    "summary": "Detected from reference-harness-roadmap.md after a successful run.",
+    "detectedAt": 1787903584117
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "reference-harness-roadmap.md",
+      "label": "reference-harness-roadmap.md",
+      "size": 31387,
+      "copied": true
+    }
+  ]
+}
