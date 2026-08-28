@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "open-design-reference-harness-roadmap-mtco1paq",
+  "title": "Open Design Reference Harness Roadmap",
+  "version": "0.1.0",
+  "description": "Turn Open Design's website-cloning workflow into a dependable harness for studying, reproducing, and adapting web references. A visually convincing screenshot must never hide broken assets, interactions, routes, privacy ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
